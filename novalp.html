@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AEIG | Proteção que Liberta Sua Família Inteira</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        .header {
+            background: #fff;
+            padding: 15px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo img {
+            max-height: 50px;
+            width: auto;
+        }
+        
+        .header-btn {
+            background: #FF6B35;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+        
+        /* Hero */
+        .hero {
+            background: #1B365D;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 18px 40px;
+            background: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin: 10px;
+        }
+        
+        .btn:hover {
+            opacity: 0.9;
+        }
+        
+        /* Sections */
+        .section {
+            padding: 60px 0;
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+            color: #1B365D;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        .content h3 {
+            font-size: 2rem;
+            color: #1B365D;
+            margin-bottom: 15px;
+        }
+        
+        .content p {
+            margin-bottom: 20px;
+            color: #555;
+        }
+        
+        .testimonial {
+            background: #f4f7f6;
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 5px solid #FF6B35;
+        }
+        
+        .testimonial p {
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+        
+        .testimonial span {
+            font-weight: bold;
+            color: #1B365D;
+        }
+        
+        .gray-bg {
+            background: #f4f7f6;
+        }
+        
+        /* Benefits List */
+        .benefits {
+            list-style: none;
+        }
+        
+        .benefits li {
+            margin-bottom: 10px;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .benefits li:before {
+            content: "✅";
+            position: absolute;
+            left: 0;
+        }
+        
+        /* Table */
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .table th,
+        .table td {
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .table th {
+            background: #1B365D;
+            color: white;
+        }
+        
+        .table .no {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        
+        .table .yes {
+            color: #4CAF50;
+            font-weight: bold;
+        }
+        
+        /* Urgency */
+        .urgency {
+            background: #1B365D;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        
+        .offer {
+            color: #FF6B35;
+            font-weight: bold;
+            font-size: 1.3rem;
+            margin: 20px 0;
+        }
+        
+        #countdown {
+            font-size: 3rem;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        /* Form */
+        .form-section {
+            background: #f4f7f6;
+            padding: 60px 0;
+        }
+        
+        .form-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        
+        .form-btn {
+            width: 100%;
+            padding: 18px;
+            background: #FF6B35;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 15px;
+        }
+        
+        .whatsapp-btn {
+            background: #4CAF50;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+        }
+        
+        .cotador-btn {
+            background: #1B365D;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+        }
+        
+        .form-result {
+            margin-top: 15px;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+            display: none;
+        }
+        
+        .options h3 {
+            color: #1B365D;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .options p {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #555;
+        }
+        
+        /* Footer */
+        .footer {
+            background: #222;
+            color: #aaa;
+            text-align: center;
+            padding: 40px 0;
+        }
+        
+        .footer a {
+            color: #aaa;
+            text-decoration: none;
+        }
+        
+        /* Mobile */
+        @media (max-width: 768px) {
+            .grid, .form-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <img src="https://www.aeig.org.br/uploads/admin_logos/24/aa65e3625afd6128bc849d448101e06b.png" alt="AEIG Proteção Mutualista">
+            </div>
+            <a href="#form" class="header-btn">Cote Agora</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Finalmente: Proteção que Liberta Sua Família Inteira (E Você Ainda Não Viu Nada)</h1>
+            <p>Imagine sua família inteira podendo dirigir seu carro protegido. Sem limitação de condutor, sem taxa extra, sem burocracia. Parece bom demais? Espere até saber o resto...</p>
+            <a href="#liberdade" class="btn">Descobrir Todos os Benefícios</a>
+        </div>
+    </section>
+
+    <section class="section" id="liberdade">
+        <div class="container grid">
+            <div class="content">
+                <h3>Sua Família Inteira Protegida</h3>
+                <p>Chega de limitar quem pode dirigir seu carro. Na AEIG, seu filho, sua esposa, seus pais... qualquer pessoa da família pode usar o veículo protegido. Sem taxa extra, sem burocracia, sem limitação.</p>
+                <a href="#form" class="btn" style="background: #1B365D;">Quero Essa Liberdade</a>
+            </div>
+            <div class="testimonial">
+                <p>"Minha filha de 19 anos usa o carro para faculdade. Minha esposa para trabalhar. Eu para tudo. Todos protegidos, sem taxa extra. Isso é liberdade real."</p>
+                <span>- Roberto M., São Paulo/SP</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section gray-bg">
+        <div class="container grid">
+            <div class="testimonial" style="background: white;">
+                <p>"Estava voltando de viagem quando o pneu furou na estrada, de noite. Liguei para AEIG e em 40 minutos o guincho estava lá. Segurança que não tem preço."</p>
+                <span>- Carla S., Campinas/SP</span>
+            </div>
+            <div class="content">
+                <h3>Assistência 24h Quando Você Realmente Precisa</h3>
+                <p>A assistência 24h não é sobre usar toda hora. É sobre SABER que está lá quando você precisar. É a diferença entre dirigir preocupado e dirigir tranquilo.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Quando o Inesperado Acontece</h2>
+            <div class="grid">
+                <div class="testimonial">
+                    <p>"Roubaram meu carro na porta de casa. A AEIG me indenizou e consegui recomeçar. Sem a proteção, teria perdido anos de economia."</p>
+                    <span>- Fernando P., Jundiaí/SP</span>
+                </div>
+                <div class="testimonial">
+                    <p>"Batida no cruzamento, culpa minha. Meu carro e o do terceiro. Paguei a franquia e a AEIG resolveu o resto. Sem a proteção, teria sido um prejuízo gigantesco."</p>
+                    <span>- Patricia L., Sorocaba/SP</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section gray-bg">
+        <div class="container grid">
+            <div class="content">
+                <h3>A Proteção que Não Te Julga</h3>
+                <p>Jovem? Idoso? Nome no SPC? Carro rebaixado? Aqui você não é julgado pelo seu passado, sua idade ou suas escolhas. É simplesmente protegido.</p>
+            </div>
+            <div class="testimonial" style="background: white;">
+                <p>"Tenho 22 anos e carro rebaixado. Fui rejeitado por 3 seguradoras. A AEIG me aceitou sem complicação e com um processo muito mais simples."</p>
+                <span>- Lucas F., Santos/SP</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container grid">
+            <div class="testimonial">
+                <p>"Quebraram meu vidro no estacionamento. Achei que ia pagar do bolso. A AEIG cobriu tudo. Nem sabia que vidro estava incluído."</p>
+                <span>- Marina L., Sorocaba/SP</span>
+            </div>
+            <div class="content">
+                <h3>E Ainda Tem Mais...</h3>
+                <ul class="benefits">
+                    <li>Cobertura para vidros, faróis e lanternas</li>
+                    <li>Clube de benefícios com descontos exclusivos</li>
+                    <li>Pagamento simples em um único boleto mensal</li>
+                    <li>Sem análise de perfil ou consulta ao SPC/Serasa</li>
+                    <li>Aceita carros usados, rebaixados e modificados*</li>
+                </ul>
+                <p style="font-size: 0.8rem; color: #999;">*Sujeito à análise técnica</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section gray-bg">
+        <div class="container">
+            <h2 class="section-title">AEIG vs Outros: A Diferença é Gritante</h2>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Benefício</th>
+                        <th>Seguros Tradicionais</th>
+                        <th>AEIG</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Condutores</td>
+                        <td class="no">❌ Só você</td>
+                        <td class="yes">✅ Família inteira</td>
+                    </tr>
+                    <tr>
+                        <td>Análise de Perfil</td>
+                        <td class="no">❌ Sim</td>
+                        <td class="yes">✅ Não</td>
+                    </tr>
+                    <tr>
+                        <td>Consulta SPC/Serasa</td>
+                        <td class="no">❌ Sim</td>
+                        <td class="yes">✅ Não</td>
+                    </tr>
+                    <tr>
+                        <td>Cobertura de Vidros</td>
+                        <td class="no">❌ Opcional caro</td>
+                        <td class="yes">✅ Incluso</td>
+                    </tr>
+                    <tr>
+                        <td>Clube de Benefícios</td>
+                        <td class="no">❌ Não tem</td>
+                        <td class="yes">✅ Incluso</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="urgency">
+        <div class="container">
+            <h2>Tudo Isso Por Menos de R$ 4,50 Por Dia</h2>
+            <p>Proteção completa, liberdade familiar, assistência 24h, sem preconceito e clube de benefícios. A partir de R$ 129,90/mês.</p>
+            <p class="offer">CONDIÇÃO ESPECIAL: Isenção total da taxa de adesão + desconto na primeira mensalidade (Economia de até R$ 200)!</p>
+            <div id="countdown">47h 59m 30s</div>
+            <a href="#form" class="btn">GARANTIR MINHA CONDIÇÃO ESPECIAL</a>
+        </div>
+    </section>
+
+    <section class="form-section" id="form">
+        <div class="container">
+            <div class="form-container">
+                <h2 style="text-align: center; color: #1B365D; margin-bottom: 20px;">Liberte Sua Família Agora</h2>
+                <p style="text-align: center; margin-bottom: 30px;">Preencha os dados e nossa equipe entrará em contato. Processo de aprovação rápido e sem burocracia.</p>
+                
+                <div class="form-grid">
+                    <div class="form-side">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="nome" placeholder="Seu Nome Completo" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="whatsapp" placeholder="Seu WhatsApp (11) 99999-9999" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" placeholder="Seu E-mail" required>
+                            </div>
+                            <button type="submit" class="form-btn">CONTRATAR AGORA</button>
+                        </form>
+                        <div id="formResult" class="form-result"></div>
+                    </div>
+                    
+                    <div class="options">
+                        <h3>Prefere Contato Imediato?</h3>
+                        <p>Nossa equipe está online para te atender.</p>
+                        
+                        <a href="https://wa.me/5519981838424?text=Olá!%20Vim%20da%20LP%20Liberdade%20Familiar%20e%20quero%20proteger%20meu%20carro." target="_blank" class="form-btn whatsapp-btn">📱 FALAR NO WHATSAPP</a>
+                        
+                        <a href="https://www.aeig.org.br/cotacao" target="_blank" class="form-btn cotador-btn">🔧 COTAÇÃO COMPLETA</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container" style="text-align: center;">
+            <h2 class="section-title">Pare de Viver com Limitações</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 30px; color: #555;">Sua família merece proteção completa, assistência real e liberdade total. Tudo isso existe. Chama-se AEIG.</p>
+            <a href="#form" class="btn">SIM, QUERO ESSA LIBERDADE</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>AEIG Proteção Mutualista | CNPJ: 16.887.058/0001-39</p>
+            <p>
+                <a href="tel:1140635173">Telefone: (11) 4063-5173</a> | 
+                <a href="mailto:suporte@aeig.org.br">E-mail: suporte@aeig.org.br</a> | 
+                <a href="https://www.aeig.org.br">www.aeig.org.br</a>
+            </p>
+            <p style="margin-top: 20px; font-size: 0.8rem;">© 2024 AEIG Proteção Mutualista. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Contador regressivo - INICIA AUTOMATICAMENTE
+        function startCountdown() {
+            const countdownElement = document.getElementById('countdown');
+            let endTime = new Date();
+            endTime.setHours(endTime.getHours() + 48); // 48 horas a partir de agora
+
+            const interval = setInterval(() => {
+                const now = new Date().getTime();
+                const distance = endTime - now;
+
+                if (distance < 0) {
+                    clearInterval(interval);
+                    countdownElement.innerHTML = "CONDIÇÃO ENCERRADA";
+                    return;
+                }
+
+                const hours = Math.floor(distance / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                countdownElement.innerHTML = `${String(hours).padStart(2, '0')}h ${String(minutes).padStart(2, '0')}m ${String(seconds).padStart(2, '0')}s`;
+            }, 1000);
+        }
+
+        // Máscara WhatsApp
+        document.getElementById('whatsapp').addEventListener('input', function (e) {
+            let value = e.target.value.replace(/\D/g, '');
+            value = value.replace(/^(\d{2})(\d)/g, '($1) $2');
+            value = value.replace(/(\d{5})(\d)/, '$1-$2');
+            e.target.value = value.slice(0, 15);
+        });
+
+        // Envio do formulário
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            
+            const nome = document.getElementById('nome').value;
+            const whatsapp = document.getElementById('whatsapp').value;
+            const email = document.getElementById('email').value;
+            const result = document.getElementById('formResult');
+            
+                result.innerHTML = "Por favor, preencha todos os campos.";
+                result.style.display = "block";
+                result.style.backgroundColor = "#e74c3c";
+                result.style.color = "white";
+                return;
+            }
+            
+            // Simular envio
+            result.innerHTML = "Enviando...";
+            result.style.display = "block";
+            result.style.backgroundColor = "#f39c12";
+            result.style.color = "white";
+            
+            setTimeout(() => {
+                const subject = "Novo Lead - LP Liberdade Familiar AEIG";
+                const body = `Nome: ${nome}\nWhatsApp: ${whatsapp}\nE-mail: ${email}\n\nLead da Landing Page Liberdade Familiar`;
+                
+                window.open(`mailto:comercial@aeig.org.br?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`);
+                
+                result.innerHTML = "Obrigado! Recebemos seus dados. Nossa equipe entrará em contato em breve.";
+                result.style.backgroundColor = "#4CAF50";
+                
+                document.getElementById('contactForm').reset();
+                
+                setTimeout(() => {
+                    result.style.display = "none";
+                }, 5000);
+            }, 1000);
+        });
+
+        // Iniciar contador automaticamente quando a página carregar
+        window.addEventListener('load', startCountdown);
+    </script>
+
+</body>
+</html>
